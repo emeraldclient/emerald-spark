@@ -5,7 +5,7 @@ license="GPLv3"
 
 [[mods]]
 modId="spark"
-displayName="spark"
+displayName="Emerald Spark"
 version="${pluginVersion}"
 description="${pluginDescription}"
 

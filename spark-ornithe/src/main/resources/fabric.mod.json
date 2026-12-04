@@ -1,7 +1,7 @@
 {
     "schemaVersion": 1,
     "id": "spark",
-    "name": "spark",
+    "name": "Emerald Spark",
     "version": "${pluginVersion}",
     "description": "${pluginDescription}",
     "authors": [
